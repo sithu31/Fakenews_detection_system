@@ -1,0 +1,17 @@
+com\fakenews\repository\NewsRepository.class
+com\fakenews\controller\AuthController$JwtResponse.class
+com\fakenews\service\AiPredictionService$NewsSubmission.class
+com\fakenews\model\User.class
+com\fakenews\repository\UserRepository.class
+com\fakenews\security\SecurityConfig.class
+com\fakenews\FakeNewsApplication.class
+com\fakenews\model\News.class
+com\fakenews\service\AiPredictionService$PredictionResult.class
+com\fakenews\service\AiPredictionService.class
+com\fakenews\controller\NewsController.class
+com\fakenews\controller\AuthController$SignupRequest.class
+com\fakenews\controller\AuthController.class
+com\fakenews\model\Role.class
+com\fakenews\controller\AuthController$LoginRequest.class
+com\fakenews\security\JwtUtils.class
+com\fakenews\controller\NewsController$NewsRequest.class

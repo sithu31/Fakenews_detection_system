@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://sithu14:sithu1409@fakenewspre.3ws5caw.mongodb.net/
+
+ai-module:
+  url: http://localhost:8000
+
+fake:
+  app:
+    jwtSecret: MySecretKeyForFakeNewsSystemWhichMustBeVeryLongBecauseOfHS256AlgorithmAsPerRequirements
+    jwtExpirationMs: 86400000
